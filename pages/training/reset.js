@@ -3,6 +3,7 @@ import { useRouter } from "next/router";
 import Link from "next/link";
 import Layout from "../../components/Layout";
 import { api } from "../../lib/trainingApi";
+import Spinner from "../../components/Spinner";
 
 export default function Reset() {
   const router = useRouter();
@@ -37,7 +38,7 @@ export default function Reset() {
               </div>
               {err && <p className="text-sm text-red-700" role="alert">{err}</p>}
               <button disabled={busy || !email || !token} className="w-full rounded-sm bg-navy px-6 py-3 text-sm font-medium text-white hover:bg-navy-dark disabled:opacity-60">
-                {busy ? "Saving…" : "Update password"}
+                {busy ? <Spinner /> : "Update password"}
               </button>
             </form>
           )}

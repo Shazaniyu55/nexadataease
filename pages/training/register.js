@@ -4,6 +4,7 @@ import Link from "next/link";
 import Layout from "../../components/Layout";
 import { COURSES } from "../../lib/courses";
 import { api, saveToken, safeNext } from "../../lib/trainingApi";
+import Spinner from "../../components/Spinner";
 
 const input = "mt-2 w-full border border-line bg-paper px-3 py-2.5 text-sm outline-none focus:border-navy";
 const label = "text-xs uppercase tracking-wide text-ink/45";
@@ -51,7 +52,7 @@ router.push(safeNext(router.query.next));    } catch (x) { setErr(x.message); se
             <input id="password" type="password" required minLength={6} className={input} value={f.password} onChange={set("password")} autoComplete="new-password" /></div>
           {err && <p className="text-sm text-red-700" role="alert">{err}</p>}
           <button disabled={busy} className="w-full rounded-sm bg-navy px-6 py-3 text-sm font-medium text-white transition-colors hover:bg-navy-dark disabled:opacity-60">
-            {busy ? "Creating account…" : "Create account"}
+            {busy ? <Spinner /> : "Create account"}
           </button>
           <p className="text-sm text-ink/60">Already registered? <Link href="/training/login" className="text-navy underline">Log in</Link></p>
         </form>

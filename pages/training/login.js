@@ -3,6 +3,7 @@ import { useRouter } from "next/router";
 import Link from "next/link";
 import Layout from "../../components/Layout";
 import { api, saveToken, safeNext } from "../../lib/trainingApi";
+import Spinner from "../../components/Spinner";
 
 const input = "mt-2 w-full border border-line bg-paper px-3 py-2.5 text-sm outline-none focus:border-navy";
 const label = "text-xs uppercase tracking-wide text-ink/45";
@@ -37,7 +38,7 @@ export default function Login() {
             <input id="password" type="password" required className={input} value={password} onChange={(e) => setPassword(e.target.value)} autoComplete="current-password" /></div>
           {err && <p className="text-sm text-red-700" role="alert">{err}</p>}
           <button disabled={busy} className="w-full rounded-sm bg-navy px-6 py-3 text-sm font-medium text-white transition-colors hover:bg-navy-dark disabled:opacity-60">
-            {busy ? "Logging in…" : "Log in"}
+            {busy ? <Spinner /> : "Log in"}
           </button>
         <p className="text-sm text-ink/60">
             New here? <Link href={{ pathname: "/training/register", query: router.query.next ? { next: router.query.next } : {} }} className="text-navy underline">Register</Link>

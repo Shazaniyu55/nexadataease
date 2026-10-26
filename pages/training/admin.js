@@ -3,6 +3,7 @@ import Layout from "../../components/Layout";
 import { COURSES } from "../../lib/courses";
 import { api, saveToken, clearToken, hasToken, ADMIN_KEY } from "../../lib/trainingApi";
 import Link from "next/link";
+import Spinner from "../../components/Spinner";
 
 const input = "mt-2 w-full border border-line bg-paper px-3 py-2.5 text-sm outline-none focus:border-navy";
 const label = "text-xs uppercase tracking-wide text-ink/45";
@@ -13,6 +14,8 @@ export default function Admin() {
   const [q, setQ] = useState("");
   const [f, setF] = useState({ email: "", password: "" });
   const [err, setErr] = useState("");
+  const [busy, setBusy] = useState(false);
+  
 
   async function loadData() {
     try { setData(await api("/admin/students", "GET", undefined, ADMIN_KEY)); setErr(""); }
@@ -21,11 +24,11 @@ export default function Admin() {
   useEffect(() => { if (hasToken(ADMIN_KEY)) loadData(); }, []);
 
   async function login(e) {
-    e.preventDefault(); setErr("");
+    e.preventDefault(); setErr(""); setBusy(true);;
     try {
       const d = await api("/admin/login", "POST", f, ADMIN_KEY);
       saveToken(d.token, ADMIN_KEY); await loadData();
-    } catch (x) { setErr(x.message); }
+    } catch (x) { setErr(x.message); setBusy(false);}
   }
   async function toggleCbt() {
     try {
@@ -54,7 +57,9 @@ export default function Admin() {
             <div><label className={label} htmlFor="ap">Password</label>
               <input id="ap" type="password" required className={input} value={f.password} onChange={(e) => setF({ ...f, password: e.target.value })} /></div>
             {err && <p className="text-sm text-red-700" role="alert">{err}</p>}
-            <button className="w-full rounded-sm bg-navy px-6 py-3 text-sm font-medium text-white hover:bg-navy-dark">Log in</button>
+            <button disabled={busy} className="w-full rounded-sm bg-navy px-6 py-3 text-sm font-medium text-white transition-colors hover:bg-navy-dark disabled:opacity-60">
+                       {busy ? <Spinner /> : "Log in"}
+                     </button>
           </form>
         </section>
       </Layout>
