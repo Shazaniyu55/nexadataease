@@ -9,6 +9,11 @@ self.__BUILD_MANIFEST = {
   "lowPriorityFiles": [],
   "rootMainFiles": [],
   "pages": {
+    "/": [
+      "static/chunks/webpack.js",
+      "static/chunks/main.js",
+      "static/chunks/pages/index.js"
+    ],
     "/_app": [
       "static/chunks/webpack.js",
       "static/chunks/main.js",
@@ -19,15 +24,15 @@ self.__BUILD_MANIFEST = {
       "static/chunks/main.js",
       "static/chunks/pages/_error.js"
     ],
-    "/training/admin": [
+    "/training": [
       "static/chunks/webpack.js",
       "static/chunks/main.js",
-      "static/chunks/pages/training/admin.js"
+      "static/chunks/pages/training.js"
     ],
-    "/training/login": [
+    "/training/courses": [
       "static/chunks/webpack.js",
       "static/chunks/main.js",
-      "static/chunks/pages/training/login.js"
+      "static/chunks/pages/training/courses.js"
     ]
   },
   "ampFirstPages": []
