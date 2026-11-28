@@ -93,9 +93,7 @@ export default function Home() {
       {/* Portfolio preview */}
       <section className="mx-auto max-w-6xl px-5 py-16 sm:px-8">
         <p className="text-xs uppercase tracking-wide text-ink/45">What we've built</p>
-        <h2 className="mt-3 max-w-xl text-3xl font-semibold leading-tight">
-          Three products, one payments engine.
-        </h2>
+       
 
         <div className="mt-10 space-y-6">
           <ProductPanel
@@ -146,6 +144,19 @@ export default function Home() {
                appUrl="https://play.google.com/store/apps/details?id=com.ruuvoo.app"
               image="/images/ruuvoo.png"
              imageAlt="DataEase app home screen"
+          />
+
+          <ProductPanel
+            accent="red"
+            eyebrow="Real Estate"
+            name="Fixed Assets"
+            status="Live"
+            description="Fixed Asset Limited is a leading Nigerian real estate firm specializing in property management, facility management, asset management, investment and development services."
+            points={["Groundkeeping & Gardening", "Cleaning Services", "Property Management", " Facility Management", " Asset Management", "Tenant Placement"]}
+            detailHref="/projects/fixed"
+               appUrl="https://fixedassets-nine.vercel.app/"
+              image="/logo.png"
+             imageAlt="fixed assets"
           />
         </div>
       </section>

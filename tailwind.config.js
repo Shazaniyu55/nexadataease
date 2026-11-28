@@ -18,6 +18,16 @@ module.exports = {
           dark: "#186E2A",
           light: "#6FCB82",
         },
+         red: {
+          DEFAULT: "#fa3232",
+          dark: "#a70512",
+          light: "#e35a5a",
+        },
+         blue: {
+          DEFAULT: "#0740fc",
+          dark: "#2e0ab2",
+          light: "#4b72f3",
+        },
         bronze: {
           DEFAULT: "#B98A2E",
           light: "#E0BD73",

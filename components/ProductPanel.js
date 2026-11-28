@@ -6,6 +6,8 @@ const ACCENTS = {
   green: "border-green",
   navy: "border-navy",
   bronze: "border-bronze",
+  red: "border-red",
+  blue: "border-blue",
 };
 
 export default function ProductPanel({

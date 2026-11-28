@@ -3,6 +3,5 @@
   "/_error": "pages/_error.js",
   "/_document": "pages/_document.js",
   "/": "pages/index.js",
-  "/training": "pages/training.js",
-  "/training/courses": "pages/training/courses.js"
+  "/projects/fixed": "pages/projects/fixed.js"
 }
