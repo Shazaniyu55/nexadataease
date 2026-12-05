@@ -3,5 +3,5 @@
   "/_error": "pages/_error.js",
   "/_document": "pages/_document.js",
   "/": "pages/index.js",
-  "/projects/fixed": "pages/projects/fixed.js"
+  "/projects/elite": "pages/projects/elite.js"
 }

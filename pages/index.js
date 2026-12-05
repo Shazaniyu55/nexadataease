@@ -158,6 +158,19 @@ export default function Home() {
               image="/logo.png"
              imageAlt="fixed assets"
           />
+
+            <ProductPanel
+            accent="green"
+            eyebrow="Agro Commodities"
+            name="EliteResources And Trade Limited"
+            status="Live"
+            description="EliteResources And Trade Limited is a leading Nigerian agro commodities firm specializing in the trade and distribution of high-quality agricultural products."
+            points={["Seesame Seed", "CashewNut", "Maize", "Rice", "Soybean", "Wheat"]}
+            detailHref="/projects/elite"
+               appUrl="https://eliteresourcestrade.com/"
+              image="/images/elite.jpeg"
+             imageAlt="fixed assets"
+          />
         </div>
       </section>
 
