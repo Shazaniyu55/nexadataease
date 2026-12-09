@@ -9,6 +9,7 @@ const LINKS = [
   { href: "/team", label: "Team" },
   { href: "/contact", label: "Contact" },
   { href: "/training", label: "Training" },
+  { href: "/hire", label: "Hire Professional" },
 ];
 
 export default function Navbar() {

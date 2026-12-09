@@ -12,7 +12,7 @@ const Setting = require("./models/Setting");
 const QUESTIONS = require("./questions");
 
 const PORT = process.env.PORT || 5000;
-const MONGODB_URI = process.env.MONGODB_URI || "mongodb+srv://shazaniyu_db_user:9ZJ2BFmTrWYfP8gD@cluster0.lh8bzsp.mongodb.net/";
+const MONGODB_URI = process.env.MONGODB_URI ;
 const SECRET = process.env.JWT_SECRET;
 if (!SECRET) { console.error("Set JWT_SECRET in server/.env"); process.exit(1); }
 const ORIGINS = (process.env.CLIENT_ORIGIN || "http://localhost:3000").split(",").map((s) => s.trim());
@@ -250,11 +250,13 @@ app.post("/api/admin/cbt", adminAuth, h(async (req, res) => {
 
 /* ---- instructors, courses, Cloudinary, Paystack ---- */
 require("./marketplace")(app, { h, limit, auth, adminAuth, sendMail, SECRET, CLIENT_URL });
+require("./hire")(app, { h, limit, adminAuth, sendMail, CLIENT_URL });
 /* ---- errors + start ---- */
 app.use((err, req, res, next) => { // eslint-disable-line no-unused-vars
   console.error(err);
   res.status(500).json({ error: "Server error. Please try again." });
 });
+
 
 module.exports = app; // Vercel imports this (see api/index.js)
 
