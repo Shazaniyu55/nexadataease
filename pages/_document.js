@@ -14,6 +14,9 @@ export default function Document() {
         <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
         <link rel="icon" href="/favicon.png" type="image/png" />
         <link rel="apple-touch-icon" href="/favicon.png" />
+        
+      <script src="https://elfsightcdn.com/platform.js" async></script>
+      <div class="elfsight-app-36e424b3-abbd-49fd-a480-2a75eb92e48f" data-elfsight-app-lazy></div>
         <meta name="theme-color" content="#132A3C" />
       </Head>
       <body>

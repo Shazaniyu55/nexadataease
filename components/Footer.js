@@ -12,9 +12,9 @@ export default function Footer() {
               A Nigerian technology company building payments, mobility and
               financial infrastructure for everyday people.
             </p>
-            <p className="mt-4 text-xs uppercase tracking-wide text-white/45">
+            {/* <p className="mt-4 text-xs uppercase tracking-wide text-white/45">
               Registered with the Corporate Affairs Commission (CAC), Nigeria
-            </p>
+            </p> */}
           </div>
 
           <div>
@@ -44,7 +44,6 @@ export default function Footer() {
 
         <div className="mt-12 flex flex-col gap-2 border-t border-white/10 pt-6 text-xs text-white/40 sm:flex-row sm:items-center sm:justify-between">
           <p>&copy; {new Date().getFullYear()} NexaDataEase Limited. All rights reserved.</p>
-          <p>RC number on request — CAC registered</p>
         </div>
       </div>
     </footer>

@@ -28,9 +28,9 @@ export default function Home() {
               .
             </h1>
             <p className="mt-6 max-w-prose text-lg leading-relaxed text-ink/70">
-              NexaDataEase is a Lagos-based technology company. We build the
+              NexaDataEase is a Abuja based technology company. We build the
               products and the payment infrastructure underneath them 
-              starting with bills, travel and interstate mobility.
+              starting with bills, travel , interstate mobility, real estate and agro based solutions.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
               <Link
@@ -50,17 +50,17 @@ export default function Home() {
 
           {/* Credential strip */}
           <dl className="relative mt-14 grid grid-cols-2 gap-x-8 gap-y-6 border-y border-line py-7 sm:grid-cols-4">
-            <div>
+            {/* <div>
               <dt className="text-xs uppercase tracking-wide text-ink/45">Status</dt>
               <dd className="mt-1 text-sm font-medium">CAC registered</dd>
-            </div>
+            </div> */}
             <div>
               <dt className="text-xs uppercase tracking-wide text-ink/45">Headquarters</dt>
-              <dd className="mt-1 text-sm font-medium">Lagos, Nigeria</dd>
+              <dd className="mt-1 text-sm font-medium">Abuja, Nigeria</dd>
             </div>
             <div>
               <dt className="text-xs uppercase tracking-wide text-ink/45">Focus areas</dt>
-              <dd className="mt-1 text-sm font-medium">Payments · Travel · Mobility</dd>
+              <dd className="mt-1 text-sm font-medium">Payments · Travel · Mobility . Agriculture. Real-Estate . AI/ML</dd>
             </div>
             <div>
               <dt className="text-xs uppercase tracking-wide text-ink/45">Products live</dt>
