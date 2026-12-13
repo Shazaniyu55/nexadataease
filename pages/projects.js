@@ -70,6 +70,45 @@ export default function Projects() {
                         image="/images/ruuvoo.png"
                        imageAlt="DataEase app home screen"
                     />
+
+                    <ProductPanel
+                                accent="red"
+                                eyebrow="Real Estate"
+                                name="Fixed Assets"
+                                status="Live"
+                                description="Fixed Asset Limited is a leading Nigerian real estate firm specializing in property management, facility management, asset management, investment and development services."
+                                points={["Groundkeeping & Gardening", "Cleaning Services", "Property Management", " Facility Management", " Asset Management", "Tenant Placement"]}
+                                detailHref="/projects/fixed"
+                                   appUrl="https://fixedassets-nine.vercel.app/"
+                                  image="/logo.png"
+                                 imageAlt="fixed assets"
+                              />
+                    
+                                <ProductPanel
+                                accent="green"
+                                eyebrow="Agro Commodities"
+                                name="EliteResources And Trade Limited"
+                                status="Live"
+                                description="EliteResources And Trade Limited is a leading Nigerian agro commodities firm specializing in the trade and distribution of high-quality agricultural products."
+                                points={["Seesame Seed", "CashewNut", "Maize", "Rice", "Soybean", "Wheat"]}
+                                detailHref="/projects/elite"
+                                   appUrl="https://eliteresourcestrade.com/"
+                                  image="/images/elite.jpeg"
+                                 imageAlt="fixed assets"
+                              />
+                    
+                               <ProductPanel
+                                accent="blue"
+                                eyebrow="KashBolt"
+                                name="Your Digital Wallet, VTU & Crypto Made Easy."
+                                status="Live"
+                                description="KashBolt is your all-in-one platform for seamless VTU services and cryptocurrency transactions. Buy airtime, data, pay utility bills, and manage your digital assets conveniently, securely, and effortlessly — all in one app."
+                                points={["Airtime", "GiftCard", "Electricity", "Cable/TV", "Crypto"]}
+                                detailHref="/projects/kashbolt"
+                                   appUrl="https://play.google.com/apps/internaltest/4700971584848841456"
+                                  image="/images/kashbolt.png"
+                                 imageAlt="fixed assets"
+                              />
         </div>
       </section>
 

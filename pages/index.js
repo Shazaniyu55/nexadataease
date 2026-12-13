@@ -171,6 +171,19 @@ export default function Home() {
               image="/images/elite.jpeg"
              imageAlt="fixed assets"
           />
+
+           <ProductPanel
+            accent="blue"
+            eyebrow="KashBolt"
+            name="Your Digital Wallet, VTU & Crypto Made Easy."
+            status="Live"
+            description="KashBolt is your all-in-one platform for seamless VTU services and cryptocurrency transactions. Buy airtime, data, pay utility bills, and manage your digital assets conveniently, securely, and effortlessly — all in one app."
+            points={["Airtime", "GiftCard", "Electricity", "Cable/TV", "Crypto"]}
+            detailHref="/projects/kashbolt"
+               appUrl="https://play.google.com/apps/internaltest/4700971584848841456"
+              image="/images/kashbolt.png"
+             imageAlt="fixed assets"
+          />
         </div>
       </section>
 
