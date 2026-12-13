@@ -16,7 +16,7 @@ export default function Ruuvoo() {
         "Gift Cards",
         "Roadmap: escrow-secured payments with licensed banking partners",
       ]}
-      appUrl="https://play.google.com/store/apps/details?id=com.ruuvoo.app"
+      appUrl="https://play.google.com/apps/internaltest/4700971584848841456"
       screenshots={[
         "/images/ruuvoo1.png",
       ]}
