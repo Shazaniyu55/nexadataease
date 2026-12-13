@@ -3,7 +3,6 @@
   "/_error": "pages/_error.js",
   "/_document": "pages/_document.js",
   "/": "pages/index.js",
-  "/projects": "pages/projects.js",
   "/projects/kashbolt": "pages/projects/kashbolt.js",
   "/projects/elite": "pages/projects/elite.js"
 }
