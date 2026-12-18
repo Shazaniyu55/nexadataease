@@ -15,8 +15,19 @@ const PORT = process.env.PORT || 5000;
 const MONGODB_URI = process.env.MONGODB_URI ;
 const SECRET = process.env.JWT_SECRET;
 if (!SECRET) { console.error("Set JWT_SECRET in server/.env"); process.exit(1); }
-const ORIGINS = (process.env.CLIENT_ORIGIN || "http://localhost:3000").split(",").map((s) => s.trim());
+
+const DEFAULT_ORIGINS = [
+  "https://www.nexadataease.com",
+  "https://nexadataease.com",
+  "http://localhost:3000",
+];
+const ORIGINS = process.env.CLIENT_ORIGIN
+  ? process.env.CLIENT_ORIGIN.split(",").map((s) => s.trim().replace(/\/$/, ""))
+  : DEFAULT_ORIGINS;
 const CLIENT_URL = ORIGINS[0] === "*" ? "http://localhost:3000" : ORIGINS[0];
+
+// const ORIGINS = (process.env.CLIENT_ORIGIN || "http://localhost:3000").split(",").map((s) => s.trim());
+// const CLIENT_URL = ORIGINS[0] === "*" ? "http://localhost:3000" : ORIGINS[0];
 const ADMIN_EMAIL = (process.env.ADMIN_EMAIL || "").toLowerCase();
 const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || "";
 
@@ -24,7 +35,15 @@ const CBT_MINUTES = 10, MAX_ATTEMPTS = 2, PASS_MARK = 50, GRACE_MS = 60 * 1000;
 
 const app = express();
 app.set("trust proxy", 1);
-app.use(cors({ origin: ORIGINS.includes("*") ? true : ORIGINS }));
+const corsOptions = {
+  origin: ORIGINS.includes("*") ? true : ORIGINS,
+  methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
+  allowedHeaders: ["Content-Type", "Authorization"],
+  optionsSuccessStatus: 204,
+};
+app.use(cors(corsOptions));
+app.options("*", cors(corsOptions)); // answer preflights for every route
+// app.use(cors({ origin: ORIGINS.includes("*") ? true : ORIGINS }));
 //app.use(express.json());
 app.use(express.json({ verify: (req, res, buf) => { req.rawBody = buf; } })); // rawBody is needed to check Paystack webhook signatures
 
