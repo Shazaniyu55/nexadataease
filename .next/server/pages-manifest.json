@@ -3,7 +3,6 @@
   "/_error": "pages/_error.js",
   "/_document": "pages/_document.js",
   "/": "pages/index.js",
-  "/hire": "pages/hire.js",
-  "/training": "pages/training.js",
-  "/training/courses": "pages/training/courses.js"
+  "/projects/vocal": "pages/projects/vocal.js",
+  "/projects": "pages/projects.js"
 }

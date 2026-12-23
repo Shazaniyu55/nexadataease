@@ -176,12 +176,25 @@ export default function Home() {
             accent="blue"
             eyebrow="KashBolt"
             name="Your Digital Wallet, VTU & Crypto Made Easy."
-            status="Live"
+            status="production"
             description="KashBolt is your all-in-one platform for seamless VTU services and cryptocurrency transactions. Buy airtime, data, pay utility bills, and manage your digital assets conveniently, securely, and effortlessly — all in one app."
             points={["Airtime", "GiftCard", "Electricity", "Cable/TV", "Crypto"]}
             detailHref="/projects/kashbolt"
                appUrl="https://play.google.com/apps/internaltest/4700971584848841456"
               image="/images/kashbolt.png"
+             imageAlt="fixed assets"
+          />
+
+          <ProductPanel
+            accent="blue"
+            eyebrow="VocalHive"
+            name="Your virtual assistant for seamless communication and productivity."
+            status="production"
+            description="VocalHive is your virtual assistant for seamless communication and productivity. Stay organized, manage your tasks, and boost your efficiency with our intelligent platform."
+            points={["Task Management", "Calendar Integration", "Voice Commands", "Note Taking", "Reminders"]}
+            detailHref="/projects/vocal"
+               appUrl=""
+              image="/images/vocal.png"
              imageAlt="fixed assets"
           />
         </div>

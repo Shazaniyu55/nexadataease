@@ -24,20 +24,15 @@ self.__BUILD_MANIFEST = {
       "static/chunks/main.js",
       "static/chunks/pages/_error.js"
     ],
-    "/hire": [
+    "/projects": [
       "static/chunks/webpack.js",
       "static/chunks/main.js",
-      "static/chunks/pages/hire.js"
+      "static/chunks/pages/projects.js"
     ],
-    "/training": [
+    "/projects/vocal": [
       "static/chunks/webpack.js",
       "static/chunks/main.js",
-      "static/chunks/pages/training.js"
-    ],
-    "/training/courses": [
-      "static/chunks/webpack.js",
-      "static/chunks/main.js",
-      "static/chunks/pages/training/courses.js"
+      "static/chunks/pages/projects/vocal.js"
     ]
   },
   "ampFirstPages": []
